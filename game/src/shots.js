@@ -23,9 +23,9 @@ export function applyShot(state, rng, params) {
   if (shot === 'play') {
     startRound(state, rng);
     spell(state, rng, pickSpellable(state, ['HARVEST', 'GARDEN', 'LETTER', 'GOLDEN', 'ORCHARD']));
-    spell(state, rng, pickSpellable(state, ['FIELD', 'APPLE', 'GROW', 'WORD', 'SUN']));
+    spell(state, rng, pickSpellable(state, ['FIELD', 'APPLE', 'GROW', 'WORD', 'SUN', 'CAKE', 'STAR', 'TREE', 'LEAF', 'SEED', 'RAIN', 'TEA', 'EAT', 'THE', 'FOR', 'AND']));
     // A third word, half-typed, with the last harvest's praise still up.
-    const next = pickSpellable(state, ['BLOOM', 'SEED', 'LEAF', 'TREE', 'RAIN']);
+    const next = pickSpellable(state, ['BLOOM', 'SEED', 'LEAF', 'TREE', 'RAIN', 'STAR', 'CAKE', 'FIELD', 'GROW']);
     if (next !== null) {
       for (const letter of next.slice(0, Math.min(4, next.length - 1))) typeLetter(state, letter);
     }
